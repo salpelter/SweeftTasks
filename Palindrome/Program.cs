@@ -10,5 +10,5 @@ try
 }
 catch (ArgumentException ex)
 {
-    Console.WriteLine($"Something went wrong: {ex.Message}");
+    Console.WriteLine($"{ex.Message}");
 }
