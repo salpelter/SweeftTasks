@@ -13,6 +13,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Parentheses", "Parentheses\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stairs", "Stairs\Stairs.csproj", "{F66C2EDC-7A95-420C-92AC-120862F539CD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchoolApp", "SchoolApp\SchoolApp.csproj", "{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -83,6 +85,18 @@ Global
 		{F66C2EDC-7A95-420C-92AC-120862F539CD}.Release|x64.Build.0 = Release|Any CPU
 		{F66C2EDC-7A95-420C-92AC-120862F539CD}.Release|x86.ActiveCfg = Release|Any CPU
 		{F66C2EDC-7A95-420C-92AC-120862F539CD}.Release|x86.Build.0 = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|x64.Build.0 = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Debug|x86.Build.0 = Debug|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|x64.ActiveCfg = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|x64.Build.0 = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|x86.ActiveCfg = Release|Any CPU
+		{BC69B341-B28D-409F-9EB0-9AA29B59AB2E}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
