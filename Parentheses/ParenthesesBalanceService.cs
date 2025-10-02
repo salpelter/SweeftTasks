@@ -21,6 +21,6 @@ public static class ParenthesesBalanceService
                 return false;
         }
 
-        return balance == 0 ? true : false;
+        return balance == 0;
     }
 }
